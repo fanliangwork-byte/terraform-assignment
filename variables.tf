@@ -1,5 +1,11 @@
-variable "instance_name" {
-  description = "Value of the Name tag for the EC2 instance"
+variable "instance1_name" {
+  description = "Name of the first EC2 instance"
   type        = string
-  default     = "ExampleAppServerInstance"
+  default     = "WebServer1"
+}
+
+variable "instance2_name" {
+  description = "Name of the second EC2 instance"
+  type        = string
+  default     = "WebServer2"
 }
